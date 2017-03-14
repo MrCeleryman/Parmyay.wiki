@@ -12,5 +12,14 @@ In the following keys, square brackets donate an element that may not always be 
 
 ## File Naming
 
-File names must all be done in camel case and be named appropriately to the the files function
+File names which include the extensions:
+* .js
+* .vue
+* .ts
+* .html
+* .css
+* .json
+* .go
+
+Must be done in camel case and be named appropriately to the the files function
 * E.g. `triSwitch.vue` and `app.vue`
