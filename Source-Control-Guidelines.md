@@ -1,6 +1,6 @@
-# Welcome to parmyay's source control guidelines!
+# Welcome to Parmyay's source control guidelines!
 
-### You must be a developer who loves parm(y)(i)s!
+### You must be a developer who loves parm(y)(i)(a)s!
 
 ## Branch Naming
 
@@ -9,3 +9,8 @@ In the following keys, square brackets donate an element that may not always be 
   + E.g. `patch-settings-#4` and `patch-scrollbar-#45`
 * Feature - **`feature-project_component[-#issueNo]`**
   + E.g. `feature-scrollbar` and `feature-menu-#3`
+
+## File Naming
+
+File names must all be done in camel case and be named appropriately to the the files function
+* E.g. `triSwitch.vue` and `app.vue`
